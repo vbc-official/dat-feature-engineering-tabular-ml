@@ -1,0 +1,17 @@
+{
+  "name": "dat-feature-engineering-tabular-ml",
+  "displayName": "Leakage-Safe Feature Engineering for Tabular Machine Learning (Kỹ thuật đặc trưng chống rò rỉ dữ liệu cho Machine Learning dạng bảng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-feature-engineering-tabular-ml",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Leakage-Safe Feature Engineering for Tabular Machine Learning | Kỹ thuật đặc trưng chống rò rỉ dữ liệu cho Machine Learning dạng bảng - Thiết kế và kiểm chứng đặc trưng dự báo cho mô",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-feature-engineering-tabular-ml (Kỹ thuật đặc trưng chống rò rỉ dữ liệu cho Machine Learning dạng bảng) to my current task",
+    "Validate inputs and checklist for dat-feature-engineering-tabular-ml"
+  ]
+}
